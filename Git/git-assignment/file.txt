@@ -1,0 +1,5 @@
+Hi Welcome to GitHub
+
+This line was added from GitHub.
+This line was added from local machine
+Now this is new line
